@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мое портфолио | Frontend Developer</title>
+    <!-- Подключаем CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="logo">Мое Портфолио для собеседования</div>
+            <nav>
+                <a href="#home">Главная</a>
+                <a href="#skills">Навыки</a>
+                <a href="#projects">Проекты</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section id="home">
+        <div class="container">
+             <h1>Привет, я <span class="highlight">Махмуджон</span></h1> <!--я выделил слова Махмуджон, чтобы было заметнее, назвал калсс highlight то есть подчеркивать  -->
+            <p class="subtitle">Frontend разработчик</p>
+            <p class="description">Создаю современные и удобные веб-сайты. Знаю HTML, CSS и JavaScript.</p>
+            <button class="btn" id="contactButton">Написать мне</button>
+        </div>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills">
+        <div class="container">
+            <h2>Мои навыки</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">📄</div>
+                    <h3>HTML</h3>
+                    <p>Семантическая верстка, формы</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>CSS</h3>
+                    <p>Flexbox,адаптивная верстка</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <h3>JavaScript</h3>
+                    <p>DOM, события, функции, работа с массивами</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты с фильтрацией -->
+    <section id="projects">
+        <div class="container">
+            <h2>Мои проекты</h2>
+            
+            <!-- Кнопки фильтра -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-category="all">Все</button>
+                <button class="filter-btn" data-category="landing">Лендинги</button>
+                <button class="filter-btn" data-category="app">Приложения</button>
+            </div>
+
+            <!-- Контейнер для проектов (заполняеем через JS) -->
+            <div class="projects-grid" id="projectsContainer"></div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact">
+        <div class="container">
+            <h2>Связаться со мной</h2>
+            <div class="contact-info">
+                <p>Email: dazay1102.com</p>
+                <p>Telegram: @dazay1102</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Махмуджон. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно (изначально скрыто) -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h3>Спасибо за внимание!</h3>
+            <p>Это демонстрация модального окна, для показа.</p>
+            <button class="btn" id="modalOkButton">OK</button>
+        </div>
+    </div>
+
+    <!-- Подключаем JavaScript в конце body -->
+    <script src="script.js"></script>
+</body>
+</html>
